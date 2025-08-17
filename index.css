@@ -1,0 +1,202 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  line-height: 1.6;
+  background-color: #f5f7f5;
+  color: #2c3c2f;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/*header and navigation*/
+header {
+  background-color: #3a4a40;
+  color: white;
+  padding: 15px 0;
+  position: fixed;
+  top: 0; /* removes the space btn the nav bar and the browser */
+  width: 100%;
+  z-index: 1000;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+/* nav bar*/
+nav ul {
+  list-style-type: none;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+nav ul li a {
+  color: white;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+nav ul li a:hover {
+  color: #7b8f74;
+}
+/* Section spacing (for fixed navbar) */
+section {
+  padding-top: 100px;
+  padding-bottom: 60px;
+}
+/* About Section */
+#aboutme {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+  background-color: #dce4d9;
+  text-align: center;
+}
+#aboutme .profile-pic {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  object-fit: cover;
+  border: 4px solid;
+}
+#aboutme h1 {
+  font-size: 2em;
+  margin-bottom: 10px;
+  color: #2c3e2f;
+}
+#aboutme p {
+  max-width: 600px;
+  margin: 10px auto;
+  color: #3a4a40;
+}
+
+/* Bottom Layout Sections (Cards) */
+#bottom-layout {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  padding: 50px 20px;
+}
+
+.card {
+  background-color: #dce4d9;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s, border 0.3s;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 10px 25px rgba(123, 143, 116, 0.4);
+}
+.card.active {
+  border: 2px solid #7b8f74; /* theme green border */
+  box-shadow: 0 0 20px 5px rgba(123, 143, 116, 0.9),
+    /* inner green glow */ 0 0 40px 10px rgba(160, 190, 150, 0.8); /* outer lighter glow */
+  transform: translateY(-5px); /* lift effect like hover */
+}
+.card h3 {
+  margin-bottom: 15px;
+  color: #7b8f74;
+}
+
+.card ul {
+  list-style: none;
+}
+
+.card ul li {
+  margin-bottom: 8px;
+  color: #2c3c2f;
+}
+
+/* Projects Links */
+.project-item a {
+  display: block;
+  padding: 10px;
+  color: #7b8f74;
+  border-bottom: 1px solid #94ca9d; /*soft border*/
+  transition: color 0.3s;
+}
+
+.project-item a:hover {
+  color: #3a4a40;
+}
+
+/* Contact Section */
+#contacts {
+  background-color: #dce4d9;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+#contacts form {
+  max-width: 500px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+#contacts input,
+#contacts textarea {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #7b8f74;
+  font-size: 1em;
+  width: 100%;
+}
+
+#contacts button {
+  padding: 12px;
+  background-color: #58795e;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+#contacts button:hover {
+  background-color: #3a4a40;
+}
+
+/* Footer */
+footer {
+  background-color: #3a4a40;
+  color: white;
+  text-align: center;
+  padding: 25px 20px;
+}
+
+footer .social-links a {
+  color: white;
+  margin: 0 10px;
+  font-size: 1.4em;
+  transition: color 0.3s;
+}
+
+footer .social-links a:hover {
+  color: #7b8f74;
+}
+/* Smooth Scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Responsive adjustments for a friendly mobile  */
+@media (max-width: 768px) {
+  #aboutme {
+    flex-direction: column;
+  }
+}
+/* @media is a css rule used for media queries.*/
